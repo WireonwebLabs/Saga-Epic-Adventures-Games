@@ -8,26 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Saga-Epic-Adventures-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Saga-Epic-Adventures-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Saga** — Discover endless epic adventures in one app. Explore immersive stories.
+**Saga** — 1 つのアプリで終わりのない壮大な冒険を発見しましょう。没入型のストーリーを探索してください。
 
-[**⬇ Download Saga APK**](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases/download/v15/Saga-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/saga)
+[**⬇ Saga APK をダウンロード**](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases/download/v15/Saga-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/saga)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Saga banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Saga screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Saga screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Saga screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Saga screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Saga screenshot 4" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Saga screenshot 3" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Saga screenshot 4" />
 </p>
 
 ## 主な機能
 
-- **Saga:** Epic Adventures Step into a world of rich, interactive storytelling.
-- **Why Players Choose Saga:** Expansive Adventure Collection: Access a growing library of text-based and visual adventure games.
-- **Immersive Visuals:** Enjoy engaging storytelling accompanied by carefully designed artwork.
-- **Meaningful Choices:** Make pivotal decisions that alter the direction and outcome of each story path.
-- **Offline Accessibility:** Play your favorite interactive stories anywhere — no active internet required.
-- **Regular Content Updates:** Receive fresh updates with new stories and chapters added monthly.
+- **没入型ビジュアル:** 注意深くデザインされたアートワークとともに魅力的なストーリーテリングをお楽しみください。
+- **意味のある選択:** 各ストーリー パスの方向性と結果を変える重要な決定を下します。
+- **オフラインアクセシビリティ:** お気に入りのインタラクティブなストーリーをどこでも再生できます。アクティブなインターネットは必要ありません。
+- **定期的なコンテンツの更新:** 新しいストーリーや章が毎月追加される最新の更新情報を受け取ります。
+- **柔軟なペース:** リラックスできる謎や激しいクエストを自分のスピードで完全に探索してください。
 
 ## インストール方法
 
@@ -40,4 +39,4 @@
 
 開発 [WireonwebLabs](https://wireonweblabs.netlify.app) · サポート: wireonweblabs@gmail.com
 
-<sub>キーワード: saga, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>キーワード: 物語, レトロ＆アーケード, アンドロイドゲーム, レトロゲーム, アーケード, モバイルゲーム, apkダウンロード</sub>

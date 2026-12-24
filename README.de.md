@@ -8,26 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Saga-Epic-Adventures-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Saga-Epic-Adventures-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Saga** — Discover endless epic adventures in one app. Explore immersive stories.
+**Saga** — Entdecken Sie endlose epische Abenteuer in einer App. Entdecken Sie immersive Geschichten.
 
-[**⬇ Download Saga APK**](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases/download/v15/Saga-v15.apk) · [Alle Versionen](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases) · [Webseite](https://wireonweblabs.netlify.app/app/saga)
+[**⬇ Saga APK herunterladen**](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases/download/v15/Saga-v15.apk) · [Alle Versionen](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases) · [Webseite](https://wireonweblabs.netlify.app/app/saga)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Saga banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Saga screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Saga screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Saga screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Saga screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Saga screenshot 4" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Saga screenshot 3" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Saga screenshot 4" />
 </p>
 
 ## Funktionen
 
-- **Saga:** Epic Adventures Step into a world of rich, interactive storytelling.
-- **Why Players Choose Saga:** Expansive Adventure Collection: Access a growing library of text-based and visual adventure games.
-- **Immersive Visuals:** Enjoy engaging storytelling accompanied by carefully designed artwork.
-- **Meaningful Choices:** Make pivotal decisions that alter the direction and outcome of each story path.
-- **Offline Accessibility:** Play your favorite interactive stories anywhere — no active internet required.
-- **Regular Content Updates:** Receive fresh updates with new stories and chapters added monthly.
+- **Beeindruckende Optik:** Genießen Sie fesselndes Geschichtenerzählen, begleitet von sorgfältig gestalteten Kunstwerken.
+- **Sinnvolle Entscheidungen:** Treffen Sie entscheidende Entscheidungen, die die Richtung und das Ergebnis jedes Story-Pfads verändern.
+- **Offline-Zugänglichkeit:** Spielen Sie Ihre interaktiven Lieblingsgeschichten überall ab – keine aktive Internetverbindung erforderlich.
+- **Regelmäßige Inhaltsaktualisierungen:** Erhalten Sie monatlich neue Updates mit neuen Geschichten und Kapiteln.
+- **Flexibles Tempo:** Erkunden Sie entspannende Geheimnisse oder spannende Quests ganz in Ihrem eigenen Tempo.
 
 ## Installation
 
@@ -40,4 +39,4 @@
 
 Erstellt von [WireonwebLabs](https://wireonweblabs.netlify.app) · Support: wireonweblabs@gmail.com
 
-<sub>Schlüsselwörter: saga, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Schlüsselwörter: saga, retro & arcade, Android-Spiele, Retro-Spiele, Arkade, mobiles Spielen, APK-Download</sub>

@@ -14,20 +14,19 @@
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Saga banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Saga screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Saga screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Saga screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Saga screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Saga screenshot 4" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Saga screenshot 3" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Saga screenshot 4" />
 </p>
 
 ## Features
 
-- **Saga:** Epic Adventures Step into a world of rich, interactive storytelling.
-- **Why Players Choose Saga:** Expansive Adventure Collection: Access a growing library of text-based and visual adventure games.
 - **Immersive Visuals:** Enjoy engaging storytelling accompanied by carefully designed artwork.
 - **Meaningful Choices:** Make pivotal decisions that alter the direction and outcome of each story path.
 - **Offline Accessibility:** Play your favorite interactive stories anywhere — no active internet required.
 - **Regular Content Updates:** Receive fresh updates with new stories and chapters added monthly.
+- **Flexible Pace:** Explore relaxing mysteries or intense quests completely at your own speed.
 
 ## How to install
 

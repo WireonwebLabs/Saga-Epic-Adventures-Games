@@ -8,26 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Saga-Epic-Adventures-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Saga-Epic-Adventures-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Saga** — Discover endless epic adventures in one app. Explore immersive stories.
+**Saga** — 在一款应用程序中探索无尽的史诗冒险。探索沉浸式故事。
 
-[**⬇ Download Saga APK**](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases/download/v15/Saga-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/saga)
+[**⬇ 下载 Saga APK**](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases/download/v15/Saga-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Saga-Epic-Adventures-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/saga)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Saga banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Saga screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Saga screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Saga screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Saga screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Saga screenshot 4" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Saga screenshot 3" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Saga screenshot 4" />
 </p>
 
 ## 功能亮点
 
-- **Saga:** Epic Adventures Step into a world of rich, interactive storytelling.
-- **Why Players Choose Saga:** Expansive Adventure Collection: Access a growing library of text-based and visual adventure games.
-- **Immersive Visuals:** Enjoy engaging storytelling accompanied by carefully designed artwork.
-- **Meaningful Choices:** Make pivotal decisions that alter the direction and outcome of each story path.
-- **Offline Accessibility:** Play your favorite interactive stories anywhere — no active internet required.
-- **Regular Content Updates:** Receive fresh updates with new stories and chapters added monthly.
+- **身临其境的视觉效果:** 享受引人入胜的故事讲述以及精心设计的艺术品。
+- **有意义的选择:** 做出改变每个故事路径的方向和结果的关键决策。
+- **离线辅助功能:** 随时随地播放您最喜欢的互动故事 - 无需活跃的互联网。
+- **定期内容更新:** 接收每月添加的新故事和章节的最新更新。
+- **灵活的节奏:** 完全按照您自己的速度探索轻松的谜团或激烈的任务。
 
 ## 安装方法
 
@@ -40,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: saga, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>关键词: 传奇, 复古与街机, 安卓游戏, 复古游戏, 拱廊, 手机游戏, apk下载</sub>
